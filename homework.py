@@ -19,7 +19,7 @@ def multiplication_table():
     for i in range(1, 10):
         for j in range(1, 10):
             print(f"{i} * {j} = {i * j}")
-        print()  # ცარიელი ხაზი ჯგუფებს შორის
+        print()  
 
 
 # 3. გადახდის აპარატი
@@ -49,10 +49,3 @@ def payment_machine():
     else:
         print("ხურდა არ გეკუთვნით.")
 
-
-print("\n--- 1. ფაქტორიალი ---")
-factorial_task()
-print("\n--- 2. გამრავლების ტაბულა ---")
-multiplication_table()
-print("\n--- 3. გადახდის აპარატი ---")
-payment_machine()
